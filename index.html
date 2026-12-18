@@ -1,0 +1,105 @@
+<!doctype html>
+<html class="dark" lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mickey Leskowitz · DevOps &amp; Open Source</title>
+<meta name="description" content="DevOps Engineer at levelbuild AG, founder of community-scripts and maintainer of Proxmox VE Helper-Scripts. Explore my open source projects for virtualization and Home Assistant.">
+<link rel="icon" href="avatar.png">
+<link rel="stylesheet" href="style.css">
+<script defer src="activity.js"></script><script defer src="main.js"></script>
+</head>
+<body id="home">
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5H19V18"/></symbol>
+<symbol id="gh" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.82-.26.82-.58v-2.24c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.08 1.85 1.24 1.85 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.66-.3-5.46-1.33-5.46-5.93 0-1.31.47-2.38 1.24-3.22-.12-.31-.54-1.53.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.24 2.87.12 3.18a4.6 4.6 0 0 1 1.24 3.22c0 4.61-2.81 5.62-5.48 5.92.43.37.81 1.1.81 2.23v3.3c0 .32.22.69.83.57A12 12 0 0 0 12 .5Z"/></symbol>
+<symbol id="star" viewBox="0 0 24 24"><path d="m12 2 3 6.5 7 1-5 5 1.2 7-6.2-3.4-6.2 3.4 1.2-7-5-5 7-1Z"/></symbol>
+<symbol id="fork" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2.5"/><circle cx="18" cy="5" r="2.5"/><circle cx="12" cy="19" r="2.5"/><path d="M6 8v2q0 2 2 2h8q2 0 2-2V8M12 12v4"/></symbol>
+<symbol id="people" viewBox="0 0 24 24"><circle cx="9" cy="7" r="4"/><path d="M2 21v-2a7 6 0 0 1 14 0v2M16 3a4 4 0 0 1 0 8m2 3q4 1 4 7"/></symbol>
+</svg>
+
+<div class="layout">
+<aside>
+<div class="identity">
+<img src="avatar.png" width="100" height="100" alt="">
+<div><a class="name" href="#home">MickLesk</a>
+<div class="role" data-de="DevOps-Ingenieur">DevOps Engineer</div>
+<div class="location"><svg viewBox="0 0 24 24"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span data-de="Deutschland">Germany</span></div></div>
+</div>
+<nav>
+<a href="#home" data-de="Profil">Profile</a>
+<a href="#projects" data-de="Projekte">Repositories</a>
+<a href="#experience" data-de="Beruf">Work</a>
+<a href="#stack">Tech stack</a>
+<a href="#activity" data-de="Aktivität">Activity</a>
+</nav>
+<div class="social">
+<a href="https://github.com/MickLesk"><svg><use href="#gh"/></svg>GitHub</a>
+<a href="https://www.linkedin.com/in/micklesk/"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true"><path style="fill:currentColor;stroke:none" d="M3 2h18q1 0 1 1v18q0 1-1 1H3q-1 0-1-1V3q0-1 1-1M5 9v10h3V9zm1.5-5a1.8 1.8 0 1 0 .01 3.6A1.8 1.8 0 0 0 6.5 4M10 9v10h3v-5q0-2.5 1.9-2.5 1.6 0 1.6 2.5v5h3v-5.8q0-4.5-3.6-4.5-2 0-3 1.6V9Z" fill-rule="evenodd"/></svg>LinkedIn</a>
+</div>
+</aside>
+<main>
+<header>
+<a href="#home" class="prompt"><b>&gt;_</b> micklesk<span>@</span>github</a>
+<div class="tools"><button id="lang" aria-label="Deutsch">DE</button><button id="theme" aria-label="Light mode"><svg viewBox="0 0 24 24"></svg></button></div>
+</header>
+<section class="bio">
+<div><div class="command">~/profile &nbsp; $ whoami</div>
+<h1>Mickey Leskowitz</h1>
+<p><span data-de="Ich automatisiere die Installation und Wartung selbst gehosteter Dienste. Ich habe">I automate the setup and maintenance of self-hosted services. I founded</span> <a href="https://github.com/community-scripts">community-scripts</a> <span data-de="gegründet und betreue die">and maintain the</span> <a href="https://github.com/community-scripts/ProxmoxVE">Proxmox VE Helper-Scripts</a>.</p></div>
+<a class="summary" href="#activity">
+<div class="heading"><span data-de="GitHub-Beiträge">GitHub contributions</span><svg viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></div>
+<strong id="total">13,280</strong><div id="bars"></div><small id="range"></small></a>
+</section>
+<section id="projects">
+<div class="heading"><h2>community-scripts</h2><a href="https://github.com/orgs/community-scripts/repositories"><span data-de="Alle Repositories">All repositories</span><svg><use href="#out"/></svg></a></div>
+<div class="cards">
+<a href="https://github.com/community-scripts/ProxmoxVE">
+<h3><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="7" rx="2"/><rect x="2" y="14" width="20" height="7" rx="2"/><path d="M6 6.5h1M6 17.5h1"/></svg>Proxmox VE Helper-Scripts<svg><use href="#out"/></svg></h3>
+<p data-de="Skripte für LXC-Container, virtuelle Maschinen und Dienste auf Proxmox VE.">Shell scripts for deploying LXC containers, virtual machines and services on Proxmox VE.</p>
+<div class="meta"><span>Shell</span><svg><use href="#star"/></svg>30.4k<svg><use href="#fork"/></svg>3k</div></a>
+<a href="https://github.com/community-scripts/Incus">
+<h3><svg viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7ZM3 7l9 5 9-5M12 12v10"/></svg>Incus Helper-Scripts<svg><use href="#out"/></svg></h3>
+<p data-de="Container, virtuelle Maschinen und Anwendungen mit einem Befehl auf Incus installieren.">One-command installs for containers, virtual machines and self-hosted apps on Incus.</p>
+<div class="meta"><span>Shell</span><svg><use href="#star"/></svg>22<svg><use href="#fork"/></svg>4</div></a>
+<a href="https://github.com/community-scripts/core">
+<h3><svg viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8zM2 12l10 5 10-5M2 16l10 5 10-5"/></svg>Core<svg><use href="#out"/></svg></h3>
+<p data-de="Gemeinsame Bash-Bibliotheken, mit denen dieselben Skripte Container auf Proxmox VE und Incus erstellen.">Shared Bash libraries that let the same scripts create containers on both Proxmox VE and Incus.</p>
+<div class="meta"><span>Shell</span><svg><use href="#star"/></svg>18<svg><use href="#fork"/></svg>26</div></a>
+<a href="https://github.com/community-scripts/DevScripts">
+<h3><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v7L4 19q-1 2 2 2h12q3 0 2-2l-6-9V3M8 14h8"/></svg>DevScripts<svg><use href="#out"/></svg></h3>
+<p data-de="Hier entwickelt und testet die Community neue Skripte, bevor sie in die Proxmox VE Helper-Scripts aufgenommen werden.">Where the community develops and tests new scripts before they join the Proxmox VE Helper-Scripts.</p>
+<div class="meta"><span>Shell</span><svg><use href="#star"/></svg>214<svg><use href="#fork"/></svg>570</div></a>
+</div></section>
+<section id="home-assistant">
+<div class="heading"><h2>Home Assistant</h2><a href="https://github.com/MickLesk?tab=repositories"><span data-de="Meine Repositories">My repositories</span><svg><use href="#out"/></svg></a></div>
+<div class="cards">
+<a href="https://github.com/MickLesk/maintenance-dashboard">
+<h3><svg viewBox="0 0 24 24"><path d="M3 3h7v10H3zM14 3h7v6h-7zM3 17h7v4H3zM14 13h7v8h-7z"/></svg>Maintenance Dashboard<svg><use href="#out"/></svg></h3>
+<p data-de="Ein Home Assistant Dashboard für Wartungsintervalle, wiederkehrende Aufgaben und deren Verlauf.">A Home Assistant dashboard for recurring tasks, service intervals and maintenance history.</p>
+<div class="meta"><span class="js">JavaScript</span><svg><use href="#star"/></svg>0<svg><use href="#fork"/></svg>0</div></a>
+<a href="https://github.com/MickLesk/pinboard-card">
+<h3><svg viewBox="0 0 24 24"><path d="M15 3l6 6-3 1-4 5-1 4-8-8 4-1 5-4ZM9 15l-7 7"/></svg>Pinboard Card<svg><use href="#out"/></svg></h3>
+<p data-de="Eine gemeinsame Pinnwand für Fotos, Notizen, Aufgaben und Sprachnachrichten in Home Assistant.">A shared board for photos, notes, to-do lists and voice memos inside Home Assistant.</p>
+<div class="meta"><span class="ts">TypeScript</span><svg><use href="#star"/></svg>1<svg><use href="#fork"/></svg>0</div></a>
+</div></section>
+
+<section id="experience">
+<div class="heading"><h2 data-de="Beruf">Work</h2><a href="https://www.linkedin.com/in/micklesk/">LinkedIn<svg><use href="#out"/></svg></a></div>
+<div class="career">
+<article><h3>levelbuild AG</h3>
+<div><span data-de="DevOps-Ingenieur">DevOps Engineer</span><small data-de="Domänenarchitektur und IT-Infrastruktur">Domain architecture and IT infrastructure</small></div>
+<div>Lead Technical Consultant<small data-de="Technische Beratung und Technologiemanagement">Technical consulting and technology leadership</small></div>
+</article></div>
+</section>
+<section id="stack"><h2>Tech stack</h2>
+<div class="tags"><span>Proxmox VE</span><span>Incus</span><span>Debian</span><span>Alpine Linux</span><span>Docker</span><span>Home Assistant</span><span>Zigbee2MQTT</span><span>Shell</span><span>Go</span><span>Rust</span><span>TypeScript</span><span>Svelte</span></div></section>
+<section id="activity">
+<div class="heading"><h2 data-de="GitHub-Aktivität">GitHub activity</h2><a href="https://github.com/MickLesk?tab=overview"><span data-de="Zum Profil">View profile</span><svg><use href="#out"/></svg></a></div>
+<div class="calendar"><div id="months"></div><div id="days"></div>
+<div class="legend"><time></time><span data-de="Weniger">Less</span><i></i><i class="l1"></i><i class="l2"></i><i class="l3"></i><i class="l4"></i><span data-de="Mehr">More</span></div></div>
+</section>
+
+<footer><span data-de="GitHub-Daten vom 18.12.2026">GitHub data as of Dec 18, 2026</span><a href="https://community-scripts.org">community-scripts ↗</a><a href="https://ko-fi.com/community_scripts">Ko-fi ↗</a><a href="#home" data-de="Nach oben ↑">Back to top ↑</a></footer>
+</main></div></body></html>
+

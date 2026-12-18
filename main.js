@@ -62,9 +62,9 @@ function renderCalendar() {
   counts.forEach((value,i) => {
     const week = Math.floor(i/7);
     weeks[week] = (weeks[week] || 0) + value;
-    if (date(i).getUTCDate() === 1) {
+    if (date(i).getUTCDate() === 1 && week < 51) {
       const month = document.createElement('span');
-      month.style.gridColumn = (week+1)+' / span 3';
+      month.style.gridColumn = (week+1)+' / span 2';
       month.textContent = monthFormat.format(date(i));
       months.append(month);
     }
@@ -73,7 +73,7 @@ function renderCalendar() {
     cell.title = label(i)+' · '+contributions(value);
     days.append(cell);
   });
-  const peak = Math.max(...weeks);
+  const peak = Math.max(1,...weeks);
   weeks.forEach((value,index) => {
     const bar = document.createElement('i');
     bar.style.height = (100*value/peak)+'%';

@@ -4,11 +4,19 @@ const theme = document.querySelector('#theme');
 const translated = document.querySelectorAll('[data-de]');
 translated.forEach(el => el.dataset.en = el.textContent);
 
-function applyPreferences() {
-  renderCalendar();
+function applyPreferences(languageChanged = true) {
   const de = root.lang === 'de';
   const dark = root.classList.contains('dark');
-  translated.forEach(el => el.textContent = el.dataset[root.lang]);
+  if (languageChanged) {
+    translated.forEach(el => el.textContent = el.dataset[root.lang]);
+    renderCalendar();
+    language.lang = de ? 'en' : 'de';
+    for (const icon of document.querySelectorAll('.meta svg')) {
+      const star = icon.querySelector('use').getAttribute('href') === '#star';
+      icon.setAttribute('role','img');
+      icon.setAttribute('aria-label',star ? (de ? 'Sterne' : 'Stars') : 'Forks');
+    }
+  }
   language.textContent = de ? 'EN' : 'DE';
   language.setAttribute('aria-label', de ? 'English' : 'Deutsch');
   theme.setAttribute('aria-label', dark ? (de ? 'Heller Modus' : 'Light mode') : (de ? 'Dunkler Modus' : 'Dark mode'));
@@ -30,7 +38,7 @@ language.onclick = () => {
 };
 theme.onclick = () => {
   root.classList.toggle('dark');
-  applyPreferences();
+  applyPreferences(false);
 };
 applyPreferences();
 

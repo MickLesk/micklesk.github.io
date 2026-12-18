@@ -34,11 +34,11 @@ aside:after{
 .role{font-size:18px;margin:6px 0}
 .location{gap:6px;color:var(--dim);font-size:14px}
 .location svg{width:16px}
-nav{display:grid;gap:7px;margin:clamp(24px,6vh,70px) 0}
+nav{display:grid;gap:5px;margin:clamp(24px,5vh,60px) 0}
 nav a{font:500 15px var(--mono);color:var(--copy);gap:13px;width:fit-content;padding:8px 0}
 nav a:before{content:'';height:1px;width:24px;background:var(--dim);transition:width .2s}
 nav a.active{color:var(--mint)}
-nav a.active:before{width:47px;background:currentColor}
+nav a.active:before{width:40px;background:currentColor}
 .social{gap:20px;font-size:14px;font-weight:600}
 .social a{gap:7px}
 main{width:min(88%,1060px);margin:0 auto;min-width:0}
@@ -50,7 +50,10 @@ section{scroll-margin:32px;margin-top:42px}
 .command{font:600 14px var(--mono)}
 h1{font-size:clamp(35px,3.55vw,56px);letter-spacing:-.055em;margin:10px 0 14px}
 p{color:var(--copy)}
-.bio p a:hover,.heading a:hover{text-decoration:underline}
+.bio p+p{margin-top:10px}
+.intro{max-width:80ch;margin-top:14px}
+.intro a{color:var(--mint)}
+.intro a:hover,.bio p a:hover,.heading a:hover{text-decoration:underline;text-underline-offset:3px}
 .summary,.cards a,.career{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:21px 23px}
 .summary:hover,.cards a:hover{border-color:var(--mint)}
 .summary,.meta,.heading a,small,footer,.legend,#months,.tags{font:13px/1.45 var(--mono)}
@@ -74,6 +77,15 @@ h3 svg:last-child{margin-left:auto;color:var(--dim)}
 .meta{gap:6px;margin-top:auto}
 .meta svg{margin-left:11px}
 .meta span{color:var(--copy)}
+.changes{list-style:none;padding:0;margin:18px 0 0}
+.changes li{border-top:1px solid var(--line)}
+.changes li:last-child{border-bottom:1px solid var(--line)}
+.changes a{display:grid;grid-template-columns:166px minmax(0,1fr) 18px;gap:20px;align-items:start;padding:21px 0}
+.ref{display:flex;align-items:center;gap:8px;color:var(--mint);font:13px/1.6 var(--mono)}
+.ref svg{width:17px}
+.changes a>svg{width:16px;color:var(--dim)}
+.changes a:hover>svg{color:var(--mint)}
+.changes p{font-size:15px;line-height:1.55;margin-top:6px;max-width:74ch}
 .career,.tags{margin-top:18px}
 article{display:grid;grid-template-columns:1fr 1fr;gap:15px}
 article h3{grid-column:1/-1;color:var(--mint)}
@@ -84,7 +96,8 @@ article small{display:block;margin-top:4px;font:400 14px/1.45 DM}
 footer{margin-top:46px;padding:24px 0;border-top:1px solid var(--line);flex-wrap:wrap;gap:16px}
 footer span{margin-right:auto}
 .calendar{margin-top:17px;container-type:inline-size}
-#days,#months{display:grid;grid-template-columns:repeat(53,1fr);gap:3px}
+#days,#months{display:grid;grid-template-columns:repeat(53,minmax(0,1fr));gap:3px}
+#months span{white-space:nowrap}
 #days{grid-template-rows:repeat(7,auto);grid-auto-flow:column}
 #months,.legend,footer{font-size:12px;color:var(--dim)}
 #months{margin-bottom:5px}
@@ -93,7 +106,12 @@ i{display:block;aspect-ratio:1;border-radius:2px;background:var(--empty)}
 .legend{gap:4px;margin-top:9px}
 .legend i{width:11px}
 time{margin-right:auto}
-@container(max-width:550px){#days,#months{gap:2px}#months span:nth-child(even){visibility:hidden}i{border-radius:1px}}
+@container(max-width:550px){
+ #days,#months{gap:2px}
+ #months span:nth-child(even){display:none}
+ #months span:last-child{justify-self:end}
+ i{border-radius:1px}
+}
 @container(max-width:370px){#days,#months{gap:1px}.legend span{display:none}}
 
 
@@ -124,6 +142,7 @@ time{margin-right:auto}
  .role{font-size:15px;margin:0}
  .location{font-size:13px}
  nav{display:flex;grid-column:1/-1;grid-row:2;justify-content:space-between;margin:16px 0 6px}
+ nav a{font-size:14px}
  nav a:before{display:none}
  header{height:58px}
  .bio{margin-top:28px}
@@ -137,8 +156,11 @@ time{margin-right:auto}
  .identity{gap:10px}
  .identity img{width:56px;height:56px}
  .role{font-size:13px}
- nav a{font-size:clamp(11px,3vw,14px)}
- nav{gap:8px;flex-wrap:wrap}
+ nav{display:grid;grid-template-columns:auto auto auto;gap:0 10px}
+ nav a{font-size:clamp(12px,2.4vw,14px);padding:10px 0}
+ .changes a{grid-template-columns:1fr auto;gap:6px;padding:17px 0}
+ .changes a>svg{grid-column:2;grid-row:1}
+ .changes a>div{grid-column:1/-1}
  section{margin-top:30px}
  h1{font-size:clamp(30px,8.7vw,46px)}
  h2{font-size:18px}
@@ -148,7 +170,8 @@ time{margin-right:auto}
 }
 @media(max-width:370px){
  .cards a,.career,.summary{padding:14px}
- nav a{font-size:10px}
+ nav{grid-template-columns:auto auto}
+ nav a{font-size:13px}
  .social{gap:8px}
  .social a{font-size:12px;gap:4px}
  .identity img{width:44px;height:44px}

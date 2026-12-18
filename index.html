@@ -37,7 +37,7 @@
 <symbol id="gh" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.82-.26.82-.58v-2.24c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.08 1.85 1.24 1.85 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.66-.3-5.46-1.33-5.46-5.93 0-1.31.47-2.38 1.24-3.22-.12-.31-.54-1.53.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.24 2.87.12 3.18a4.6 4.6 0 0 1 1.24 3.22c0 4.61-2.81 5.62-5.48 5.92.43.37.81 1.1.81 2.23v3.3c0 .32.22.69.83.57A12 12 0 0 0 12 .5Z"/></symbol>
 <symbol id="star" viewBox="0 0 24 24"><path d="m12 2 3 6.5 7 1-5 5 1.2 7-6.2-3.4-6.2 3.4 1.2-7-5-5 7-1Z"/></symbol>
 <symbol id="fork" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2.5"/><circle cx="18" cy="5" r="2.5"/><circle cx="12" cy="19" r="2.5"/><path d="M6 8v2q0 2 2 2h8q2 0 2-2V8M12 12v4"/></symbol>
-<symbol id="people" viewBox="0 0 24 24"><circle cx="9" cy="7" r="4"/><path d="M2 21v-2a7 6 0 0 1 14 0v2M16 3a4 4 0 0 1 0 8m2 3q4 1 4 7"/></symbol>
+<symbol id="merge" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="16" r="2.5"/><path d="M6 8v8M6 8c0 5 4 8 9 8"/></symbol>
 </svg>
 
 <div class="layout">
@@ -50,7 +50,8 @@
 </div>
 <nav>
 <a href="#home" data-de="Profil">Profile</a>
-<a href="#projects" data-de="Projekte">Projects</a>
+<a href="#projects">community-scripts</a>
+<a href="#home-assistant">Home Assistant</a>
 <a href="#experience" data-de="Beruf">Work</a>
 <a href="#stack">Tech stack</a>
 <a href="#activity" data-de="Aktivität">Activity</a>
@@ -68,41 +69,88 @@
 <section class="bio">
 <div><div class="command">~/profile &nbsp; $ whoami</div>
 <h1 data-de="Hi, ich bin Mickey">Hi, I’m Mickey</h1>
-<p><span data-de="Ich habe">I founded</span> <a href="https://github.com/community-scripts">community-scripts</a> <span data-de="gegründet und betreue die">and maintain the</span> <a href="https://github.com/community-scripts/ProxmoxVE">Proxmox VE Helper-Scripts</a>. <span data-de="Für Home Assistant entwickle ich Dashboards und Karten.">I also build dashboards and cards for Home Assistant.</span></p></div>
+<p><span data-de="Ich habe">I founded</span> <a href="https://github.com/community-scripts">community-scripts</a> <span data-de="gegründet und bin einer der Maintainer der">and I’m one of the maintainers of the</span> <a href="https://github.com/community-scripts/ProxmoxVE">Proxmox VE Helper-Scripts</a>.</p>
+<p data-de="Für Home Assistant entwickle ich Werkzeuge für den Alltag. Damit behalte ich Filterwechsel im Blick und teile Einkaufslisten direkt auf dem Dashboard.">I also build tools for Home Assistant. They help me keep track of filter changes and share a shopping list right on the dashboard.</p></div>
 <a class="summary" href="#activity">
 <div class="heading"><span data-de="GitHub-Beiträge">GitHub contributions</span><svg viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></div>
 <strong id="total">13,201</strong><div id="bars"></div><small id="range"></small></a>
 </section>
 <section id="projects">
 <div class="heading"><h2>community-scripts</h2><a href="https://github.com/orgs/community-scripts/repositories"><span data-de="Alle Repositories">All repositories</span><svg><use href="#out"/></svg></a></div>
+<p class="intro">
+  <span data-de="Gemeinsam mit der Community setze ich">I work with other volunteers to carry on</span>
+  <a href="https://github.com/tteck/Proxmox" data-de="ttecks Arbeit">tteck’s work</a><span data-de=" fort. Mein">. My</span>
+  <a href="https://github.com/community-scripts/ProxmoxVE/blob/main/install/jellyfin-install.sh" data-de="Jellyfin-Installer">Jellyfin installer</a>
+  <span data-de="läuft unverändert unter Proxmox VE und Incus. Ich überlasse Core das Erstellen des Containers. Darin installiert mein Skript Jellyfin und FFmpeg und richtet die Hardwarebeschleunigung ein.">runs unchanged on Proxmox VE and Incus. I leave container creation to Core. Inside the container, my script installs Jellyfin and FFmpeg and sets up hardware acceleration.</span>
+</p>
 <div class="cards">
 <a href="https://github.com/community-scripts/ProxmoxVE">
 <h3><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="7" rx="2"/><rect x="2" y="14" width="20" height="7" rx="2"/><path d="M6 6.5h1M6 17.5h1"/></svg>Proxmox VE Helper-Scripts<svg><use href="#out"/></svg></h3>
-<p data-de="Mit diesen Skripten richte ich LXC-Container, virtuelle Maschinen und Dienste auf Proxmox VE ein.">I use these scripts to set up LXC containers, virtual machines and services on Proxmox VE.</p>
+<p data-de="Ich pflege Skripte für LXC-Container und virtuelle Maschinen. Dazu gehören auch Updates für Dienste, die schon länger laufen.">I maintain scripts for LXC containers and virtual machines, including updates for existing installations.</p>
 <div class="meta"><span>Shell</span><svg><use href="#star"/></svg>30.4k<svg><use href="#fork"/></svg>3k</div></a>
 <a href="https://github.com/community-scripts/Incus">
 <h3><svg viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7ZM3 7l9 5 9-5M12 12v10"/></svg>Incus Helper-Scripts<svg><use href="#out"/></svg></h3>
-<p data-de="Auf Incus installiere ich Container, virtuelle Maschinen und Apps mit einem einzigen Befehl.">On Incus, I can deploy a container, a virtual machine or a self-hosted app with one command.</p>
+<p data-de="Auf Incus nutze ich dieselben Anwendungsskripte. Für virtuelle Maschinen und die Verwaltung des Hosts gibt es eigene Incus-Werkzeuge.">On Incus, I use the same application installers alongside tools written specifically for Incus VMs and host management.</p>
 <div class="meta"><span>Shell</span><svg><use href="#star"/></svg>22<svg><use href="#fork"/></svg>4</div></a>
 <a href="https://github.com/community-scripts/core">
 <h3><svg viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8zM2 12l10 5 10-5M2 16l10 5 10-5"/></svg>Core<svg><use href="#out"/></svg></h3>
-<p data-de="Mit diesen Bash-Bibliotheken kann ich dieselben Skripte für Proxmox VE und Incus nutzen.">These Bash libraries let me use the same scripts to create containers on Proxmox VE and Incus.</p>
+<p data-de="Mit diesen Bash-Bibliotheken erkenne ich den Host, frage Einstellungen ab und erstelle den Container, bevor die Installation beginnt.">I use these shared Bash libraries to detect the host, prompt for settings and create the container before the app installer runs.</p>
 <div class="meta"><span>Shell</span><svg><use href="#star"/></svg>18<svg><use href="#fork"/></svg>26</div></a>
 <a href="https://github.com/community-scripts/DevScripts">
 <h3><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v7L4 19q-1 2 2 2h12q3 0 2-2l-6-9V3M8 14h8"/></svg>DevScripts<svg><use href="#out"/></svg></h3>
-<p data-de="Hier teste ich gemeinsam mit der Community neue Skripte vor der Veröffentlichung.">This is where I test new scripts with the community before release.</p>
+<p data-de="Hier teste ich neue Skripte mit anderen Mitgliedern der Community. Erst nach den Tests kommen sie in die Sammlung für Proxmox VE.">I test new scripts here with other contributors. Once they pass testing, I can include them in the Proxmox VE collection.</p>
 <div class="meta"><span>Shell</span><svg><use href="#star"/></svg>214<svg><use href="#fork"/></svg>570</div></a>
 </div></section>
+<section id="changes">
+  <h2 data-de="Aus meinen Pull Requests">Selected pull requests</h2>
+  <ul class="changes">
+    <li>
+      <a href="https://github.com/community-scripts/ProxmoxVE/pull/19465">
+        <span class="ref"><svg aria-hidden="true"><use href="#merge"/></svg>ProxmoxVE #19465</span>
+        <div>
+          <h3 data-de="SoulSync-Bibliotheken beim Update erhalten">Keeping SoulSync libraries intact</h3>
+          <p data-de="Beim Update wurde das Verzeichnis mit den Video- und Hörbuchdatenbanken samt Backups gelöscht. Ich habe das Update so geändert, dass es die Dateien vorher in ein dauerhaftes Datenverzeichnis verschiebt.">Updates deleted the directory holding the video and audiobook databases, including their backups. I changed the updater to move those files into persistent storage first.</p>
+        </div>
+        <svg aria-hidden="true"><use href="#out"/></svg>
+      </a>
+    </li>
+    <li>
+      <a href="https://github.com/community-scripts/ProxmoxVE/pull/19468">
+        <span class="ref"><svg aria-hidden="true"><use href="#merge"/></svg>ProxmoxVE #19468</span>
+        <div>
+          <h3 data-de="Die eigentliche Fehlermeldung im Log behalten">Keeping the original error in the log</h3>
+          <p data-de="Wenn ein LXC-Upgrade scheiterte, stand am Ende des Logs nur noch, welche Pakete APT aufgeräumt hatte. Damit der Fehler sichtbar bleibt, lasse ich das Skript nur nach einem erfolgreichen Upgrade aufräumen.">After a failed LXC upgrade, cleanup messages pushed the APT error out of the last few log lines. I changed the script to run cleanup only after a successful upgrade.</p>
+        </div>
+        <svg aria-hidden="true"><use href="#out"/></svg>
+      </a>
+    </li>
+    <li>
+      <a href="https://github.com/community-scripts/core/pull/353">
+        <span class="ref"><svg aria-hidden="true"><use href="#merge"/></svg>Core #353</span>
+        <div>
+          <h3 data-de="Ein Menü, das sich abbrechen lässt">A menu with a way out</h3>
+          <p data-de="Das alte Menü wählte nach zehn Sekunden den ersten Eintrag. Ich habe einen Dialog mit nummerierten Optionen eingebaut, in dem ich das Skript mit Esc abbrechen kann.">The old menu chose the first option after ten seconds. I added a dialog with numbered choices and a way to cancel the script by pressing Esc.</p>
+        </div>
+        <svg aria-hidden="true"><use href="#out"/></svg>
+      </a>
+    </li>
+  </ul>
+</section>
 <section id="home-assistant">
-<div class="heading"><h2>Home Assistant</h2><a href="https://github.com/MickLesk?tab=repositories"><span data-de="Meine Repositories">My repositories</span><svg><use href="#out"/></svg></a></div>
+<div class="heading"><h2>Home Assistant</h2><a href="https://micklesk.github.io/pinboard-card/demo/"><span data-de="Pinboard ausprobieren">Try Pinboard</span><svg><use href="#out"/></svg></a></div>
+<p class="intro">
+  <span data-de="Für die Hauswartung habe ich ein eigenes Panel in der Seitenleiste entwickelt. Dort kann ich">I built a sidebar panel for home maintenance. It lets me</span>
+  <a href="https://github.com/MickLesk/maintenance-dashboard/blob/main/docs/tasks.md" data-de="Aufgaben nach der tatsächlichen Laufzeit planen">schedule tasks by actual runtime</a>.
+  <span data-de="Für Dinge, die ich schnell zur Hand haben will, habe ich die Pinboard Card direkt fürs Dashboard gebaut.">For things I want at a glance, I built Pinboard Card to fit right on the dashboard.</span>
+</p>
 <div class="cards">
 <a href="https://github.com/MickLesk/maintenance-dashboard">
 <h3><svg viewBox="0 0 24 24"><path d="M3 3h7v10H3zM14 3h7v6h-7zM3 17h7v4H3zM14 13h7v8h-7z"/></svg>Maintenance Dashboard<svg><use href="#out"/></svg></h3>
-<p data-de="Hier plane ich wiederkehrende Wartungsaufgaben und sehe, wann ich sie zuletzt erledigt habe.">I use this dashboard to schedule recurring maintenance and see when I last completed each task.</p>
+<p data-de="Wann habe ich den Filter zuletzt gewechselt? Ich kann die nächste Wartung nach Datum oder Betriebsstunden planen und Material, Kosten und ein Foto beim Eintrag speichern.">When did I last change the filter? I can schedule maintenance by date or operating hours, then record the part I used, its cost and a photo.</p>
 <div class="meta"><span class="js">JavaScript</span><svg><use href="#star"/></svg>0<svg><use href="#fork"/></svg>0</div></a>
 <a href="https://github.com/MickLesk/pinboard-card">
 <h3><svg viewBox="0 0 24 24"><path d="M15 3l6 6-3 1-4 5-1 4-8-8 4-1 5-4ZM9 15l-7 7"/></svg>Pinboard Card<svg><use href="#out"/></svg></h3>
-<p data-de="Auf meiner Pinnwand teile ich Fotos, Notizen, Aufgabenlisten und Sprachnachrichten.">I built this card to share photos, notes, to-do lists and voice memos on one board.</p>
+<p data-de="Ein Tipp auf das Küchenfoto öffnet die gemeinsame Einkaufsliste. Wenn ich etwas abhake, hält Home Assistant die Liste auf allen Geräten aktuell. Auch Notizen und Sprachnachrichten passen auf die Karte.">I can tap a kitchen photo to flip it over to a shared shopping list. When I check off an item, Home Assistant syncs it across devices. The card also holds notes and voice memos.</p>
 <div class="meta"><span class="ts">TypeScript</span><svg><use href="#star"/></svg>1<svg><use href="#fork"/></svg>0</div></a>
 </div></section>
 
